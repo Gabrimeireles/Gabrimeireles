@@ -1,10 +1,19 @@
 ﻿## Sobre mim
 
-Sou engenheiro de software backend em Belo Horizonte focado em arquitetar APIs resilientes, integracoes financeiras e pipelines de dados potencializados por IA.
-
-- +12 APIs de alta disponibilidade, +6 pipelines de dados e +5 integracoes financeiras entregues.
-- 23% de reducao de custos de infraestrutura otimizando consultas SQL e modelos de dados.
-- Pipelines Python acelerando pesquisas na UFMG em 40% e plataformas mobile com ate 30% menos latencia.
+<table>
+  <tr>
+    <td valign="top">
+      Sou engenheiro de software backend em Belo Horizonte focado em arquitetar APIs resilientes, integracoes financeiras e pipelines de dados potencializados por IA.
+      <br><br>
+      - +12 APIs de alta disponibilidade, +6 pipelines de dados e +5 integracoes financeiras entregues.
+      - 23% de reducao de custos de infraestrutura otimizando consultas SQL e modelos de dados.
+      - Pipelines Python acelerando pesquisas na UFMG em 40% e plataformas mobile com ate 30% menos latencia.
+    </td>
+    <td valign="top" width="320">
+      <img width="300" src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" />
+    </td>
+  </tr>
+</table>
 
 ```python
 class Gabriel:
@@ -34,10 +43,6 @@ class Gabriel:
         ]
         self.values = ["resiliencia", "curiosidade tecnica", "pensamento sistemico"]
 ```
-
-<div align="center">
-  <img width="700" src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" />
-</div>
 
 <br></br>
 ## Linguagens e ferramentas
@@ -81,9 +86,18 @@ class Gabriel:
 
 ### Projetos em destaque
 
-- **Core PayOps (KXP Tech)** - APIs REST e integracoes SafraPay/EFI com 99.9% de uptime e modulos reutilizaveis para novos meios de pagamento.
-- **BioData Pipelines (UFMG)** - pipelines Python para sequenciamento de anticorpos com +40% de ganho em throughput e automacao de limpeza de dados.
-- **LLM Ops Toolkit** - integracoes de modelos generativos com fluxos RAG que aceleram respostas em plataformas clinicas e squads de pesquisa.
+#### Experiencia aplicada (projetos profissionais e academicos)
+
+- **Core PayOps (KXP Tech)** - APIs REST e integracoes SafraPay/EFI com foco em disponibilidade, modularidade e evolucao continua.
+- **BioData Pipelines (UFMG)** - pipelines em Python para apoio a pesquisa com automacao de preparo e processamento de dados.
+- **LLM Ops Toolkit** - integracoes com modelos generativos e fluxos RAG voltados a ganho de produtividade em produtos e pesquisa.
+
+#### Projetos publicos no GitHub
+
+- **[CoGuide_PPS_BackEnd](https://github.com/Gabrimeireles/CoGuide_PPS_BackEnd)** - backend da plataforma CoGuide, com foco em servicos e APIs.
+- **[TecWeb-BackEnd](https://github.com/Gabrimeireles/TecWeb-BackEnd)** - projeto backend para aplicacao web, com estrutura de API e persistencia.
+- **[DesafioUnisoma](https://github.com/Gabrimeireles/DesafioUnisoma)** - desafio tecnico com implementacao orientada a requisitos de produto.
+- **[rag-llm-study-guide](https://github.com/Gabrimeireles/rag-llm-study-guide)** - repositorio de estudo e experimentacao em RAG e LLMs.
 
 <div align="left">
 
