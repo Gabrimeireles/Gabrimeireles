@@ -5,9 +5,11 @@
     <td valign="top">
       Sou engenheiro de software backend em Belo Horizonte focado em arquitetar APIs resilientes, integracoes financeiras e pipelines de dados potencializados por IA.
       <br><br>
-      - +12 APIs de alta disponibilidade, +6 pipelines de dados e +5 integracoes financeiras entregues.
-      - 23% de reducao de custos de infraestrutura otimizando consultas SQL e modelos de dados.
-      - Pipelines Python acelerando pesquisas na UFMG em 40% e plataformas mobile com ate 30% menos latencia.
+      <ul>
+        <li>+12 APIs de alta disponibilidade, +6 pipelines de dados e +5 integracoes financeiras entregues.</li>
+        <li>23% de reducao de custos de infraestrutura otimizando consultas SQL e modelos de dados.</li>
+        <li>Pipelines Python acelerando pesquisas na UFMG em 40% e plataformas mobile com ate 30% menos latencia.</li>
+      </ul>
     </td>
     <td valign="top" width="320">
       <img width="300" src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" />
