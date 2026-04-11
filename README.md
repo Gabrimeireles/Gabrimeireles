@@ -1,7 +1,5 @@
 ﻿## Sobre mim
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" />
-
 Sou engenheiro de software backend em Belo Horizonte focado em arquitetar APIs resilientes, integracoes financeiras e pipelines de dados potencializados por IA.
 
 - +12 APIs de alta disponibilidade, +6 pipelines de dados e +5 integracoes financeiras entregues.
@@ -37,6 +35,10 @@ class Gabriel:
         self.values = ["resiliencia", "curiosidade tecnica", "pensamento sistemico"]
 ```
 
+<div align="center">
+  <img width="700" src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" />
+</div>
+
 <br></br>
 ## Linguagens e ferramentas
 
@@ -60,13 +62,14 @@ class Gabriel:
 
 ## Status
 
-<a href="https://github.com/Gabrimeireles">
-  <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Gabrimeireles&theme=dracula&hide_langs_below=1&exclude_repo=data-science" />
-</a>
-
-<a href="https://github.com/Gabrimeireles">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Gabrimeireles&show_icons=true&theme=dracula" />
-</a>
+<p align="center">
+  <a href="https://github.com/Gabrimeireles">
+    <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Gabrimeireles&layout=compact&theme=dracula&hide=Jupyter%20Notebook&exclude_repo=data-science" />
+  </a>
+  <a href="https://github.com/Gabrimeireles">
+    <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Gabrimeireles&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
+  </a>
+</p>
 
 <br></br>
 
