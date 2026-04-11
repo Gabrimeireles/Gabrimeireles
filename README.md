@@ -94,10 +94,10 @@ class Gabriel:
 
 #### Projetos publicos no GitHub
 
-- **[CoGuide_PPS_BackEnd](https://github.com/Gabrimeireles/CoGuide_PPS_BackEnd)** - backend da plataforma CoGuide, com foco em servicos e APIs.
+- **[CoGuide_PPS_BackEnd](https://github.com/Gabrimeireles/CoGuide_PPS_BackEnd)** - backend em NestJS com autenticacao JWT, chat multi-turno e pipeline RAG completo (ingestao, retrieval, citacoes e fallback de LLM).
+- **[CoGuide_PPS_FrontEnd](https://github.com/Gabrimeireles/CoGuide_PPS_FrontEnd)** - frontend em React + Vite integrado a API do CoGuide, com setup para Docker/Nginx e fluxo de deploy por reusable workflows.
 - **[TecWeb-BackEnd](https://github.com/Gabrimeireles/TecWeb-BackEnd)** - projeto backend para aplicacao web, com estrutura de API e persistencia.
 - **[DesafioUnisoma](https://github.com/Gabrimeireles/DesafioUnisoma)** - desafio tecnico com implementacao orientada a requisitos de produto.
-- **[rag-llm-study-guide](https://github.com/Gabrimeireles/rag-llm-study-guide)** - repositorio de estudo e experimentacao em RAG e LLMs.
 
 <div align="left">
 
