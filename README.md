@@ -21,7 +21,7 @@
 class Gabriel:
     def __init__(self):
         self.name = "Gabriel Resende Meireles"
-        self.role = "Backend Software Engineer @ KXP Tech"
+        self.role = "Backend AI Software Engineer @ Notrus AI"
         self.focus = [
             "Node.js + TypeScript",
             "Python data pipelines",
