@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td valign="top">
-      Sou engenheiro de software backend em Belo Horizonte focado em arquitetar APIs resilientes, integrações financeiras e pipelines de dados potencializados por IA.
+      Sou engenheiro de software full stack em Belo Horizonte. Hoje desenvolvo uma plataforma de atendimento com agentes de IA, do frontend aos jobs de dados, e conduzo as integrações técnicas com clientes e parceiros.
       <br><br>
       <ul>
         <li>+12 APIs de alta disponibilidade, +6 pipelines de dados e +5 integrações financeiras entregues.</li>
@@ -21,7 +21,7 @@
 class Gabriel:
     def __init__(self):
         self.name = "Gabriel Resende Meireles"
-        self.role = "Backend AI Software Engineer @ Notrus AI"
+        self.role = "Full Stack Software Engineer @ Notrus AI"
         self.focus = [
             "Node.js + TypeScript",
             "Python data pipelines",
@@ -63,6 +63,7 @@ class Gabriel:
 <code><img height="30" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"></code>
 <code><img height="30" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"></code>
 <code><img height="30" src="https://img.shields.io/badge/Git-E34F26?style=for-the-badge&logo=git&logoColor=white"></code>
+<code><img height="30" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"></code>
 <code><img height="30" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"></code>
 <code><img height="30" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"></code>
 
@@ -84,15 +85,16 @@ class Gabriel:
 
 ### Foco atual
 
-- APIs financeiras com NestJS, PostgreSQL e integrações SafraPay/EFI.
-- Pipelines de dados científicos com Python, Pandas e automação em cloud.
-- Integrações com LLMs e fluxos RAG para times de produto e pesquisa.
+- Plataforma de atendimento com agentes de IA, do frontend aos jobs de dados em Python.
+- Integrações técnicas com clientes e parceiros, da definição de escopo aos testes em homologação.
+- APIs e pipelines de dados com NestJS, TypeScript, PostgreSQL e Python.
 
 ### Projetos em destaque
 
 #### Experiência aplicada (projetos profissionais e acadêmicos)
 
-- **Core PayOps (KXP Tech)** — APIs REST e integrações SafraPay/EFI com foco em disponibilidade, modularidade e evolução contínua.
+- **Plataforma de Customer Experience com agentes de IA (Notrus AI)** — *atual.* Desenvolvimento full stack da plataforma de atendimento, do frontend aos jobs de dados, e condução das integrações técnicas com clientes e parceiros.
+- **Core PayOps (KXP Tech)** — *anterior.* APIs REST e integrações SafraPay/EFI com foco em disponibilidade, modularidade e evolução contínua.
 - **BioData Pipelines (UFMG)** — pipelines em Python para apoio à pesquisa com automação de preparo e processamento de dados.
 - **LLM Ops Toolkit** — integrações com modelos generativos e fluxos RAG voltados a ganho de produtividade em produtos e pesquisa.
 
